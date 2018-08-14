@@ -1,4 +1,3 @@
-# Systems
 This file contains a list of the systems to be included in the game
 
 ***
