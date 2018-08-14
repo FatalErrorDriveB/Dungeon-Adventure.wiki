@@ -9,5 +9,5 @@ Dungeon Adventure is a short text based game written in c++ to help me grow as a
 [Systems](https://github.com/FatalErrorDriveB/Dungeon-Adventure/wiki/Systems)
 ***
 
-Todo-list
+[Todo-list](https://github.com/FatalErrorDriveB/Dungeon-Adventure/wiki/Todo)
 ***
