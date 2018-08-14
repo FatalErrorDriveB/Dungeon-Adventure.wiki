@@ -3,7 +3,7 @@
 Dungeon Adventure is a short text based game written in c++ to help me grow as a programmer.
 
 ## Table of Contents
-Story
+[Story](https://github.com/FatalErrorDriveB/Dungeon-Adventure/wiki/Story)
 ***
 
 Systems
